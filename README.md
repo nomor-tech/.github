@@ -1,6 +1,6 @@
 # Nomor Technology | Nomor LLC — `.github`
 
-Maintainer repository for the public GitHub Organization Profile at [github.com/Nomor-Technology-Nomor-LLC](https://github.com/Nomor-Technology-Nomor-LLC).
+Maintainer repository for the public GitHub Organization Profile at [github.com/nomor-tech](https://github.com/nomor-tech).
 
 > **Privacy notice:** Before making any edit, read [PRIVACY.md](./PRIVACY.md). Only publicly approved information from `nomor.tech` and verifiable public GitHub repositories may be published here.
 
@@ -61,7 +61,7 @@ GitHub and Fastly aggressively cache SVGs referenced by branch name. Always upda
 4. Update all affected image URLs in `profile/README.md` to:
 
    ```text
-   https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/<SVG_SHA>/profile/assets/<file>.svg
+   https://raw.githubusercontent.com/nomor-tech/.github/<SVG_SHA>/profile/assets/<file>.svg
    ```
 
 5. Run the automated verification script:

@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nomor.tech" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/a6d184800e096d952c05b7117f62544f8b136923/profile/assets/hero.svg" alt="Nomor Technology | Nomor LLC — Simple idea. Serious work. Full-stack web, mobile apps, UI/UX, AI systems and managed hosting from Kathmandu, Nepal and Davis, CA." width="100%" />
+    <img src="https://raw.githubusercontent.com/nomor-tech/.github/a6d184800e096d952c05b7117f62544f8b136923/profile/assets/hero.svg" alt="Nomor Technology | Nomor LLC — Simple idea. Serious work. Full-stack web, mobile apps, UI/UX, AI systems and managed hosting from Kathmandu, Nepal and Davis, CA." width="100%" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@ You work with **one point of contact** who coordinates engineering (**Nomor Tech
 ## What We Build
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/a6d184800e096d952c05b7117f62544f8b136923/profile/assets/capabilities.svg" alt="Nomor capabilities grid: Full-Stack Web, Mobile Apps, Product UI/UX, E-Commerce, Dashboards and APIs, AI and Performance, Security and Care, and Teams and Hosting." width="100%" />
+  <img src="https://raw.githubusercontent.com/nomor-tech/.github/a6d184800e096d952c05b7117f62544f8b136923/profile/assets/capabilities.svg" alt="Nomor capabilities grid: Full-Stack Web, Mobile Apps, Product UI/UX, E-Commerce, Dashboards and APIs, AI and Performance, Security and Care, and Teams and Hosting." width="100%" />
 </p>
 
 <details>
@@ -94,4 +94,4 @@ Whether you need a **dedicated team**, a **fixed-scope build**, or **ongoing car
 
 ---
 
-<sub>© 2026 Nomor LLC and Nomor Technology Pvt. Ltd. (Nepal). Only publicly approved information is published in this repository — see [PRIVACY.md](https://github.com/Nomor-Technology-Nomor-LLC/.github/blob/main/PRIVACY.md).</sub>
+<sub>© 2026 Nomor LLC and Nomor Technology Pvt. Ltd. (Nepal). Only publicly approved information is published in this repository — see [PRIVACY.md](https://github.com/nomor-tech/.github/blob/main/PRIVACY.md).</sub>

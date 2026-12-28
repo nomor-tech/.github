@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Zero-dependency privacy, XML, Markdown, and immutable SVG SHA-pinning validator
- * for Nomor-Technology-Nomor-LLC/.github.
+ * for nomor-tech/.github.
  */
 
 import { execFileSync } from "node:child_process";
@@ -31,7 +31,7 @@ const TEXT_EXTENSIONS = new Set([
   "",
 ]);
 
-const ORG_LOGIN = "Nomor-Technology-Nomor-LLC";
+const ORG_LOGIN = "nomor-tech";
 const RAW_SVG_PREFIX = `https://raw.githubusercontent.com/${ORG_LOGIN}/.github/`;
 
 const errors = [];
